@@ -13,18 +13,19 @@ para
 
 * unorder
 * plivo
-*   does this support multiple paragraphs?
-    okay then, does it?
-
-    <code>
-
-or 
+* does this support multiple paragraphs?  
+  okay then, it does
 
 ```
 import somemodule
 
 print something
 ```
+or
+
+
+    this is some code
+    okay
 
 ___
 
