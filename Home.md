@@ -16,7 +16,7 @@ para
 * does this support multiple paragraphs?  
   okay then, it does
 
-```
+```python
 import somemodule
 
 print something
